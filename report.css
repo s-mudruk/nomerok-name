@@ -59,14 +59,14 @@ figure {font-variant-numeric:tabular-nums}
 .scores small {display:block;font-size:.96em;margin-top:.34em;color:#dce4dc}
 footer {color:var(--secondary);align-items:end;gap:1.4em;font-size:max(14px,.805em);letter-spacing:-.005em;margin-top:auto;line-height:1.4}
 .number {font-variant-numeric:tabular-nums;white-space:nowrap}
-.risks {margin:2.3em 0 2.45em;font-variant-numeric:tabular-nums;border-collapse:collapse;table-layout:fixed;width:100%;line-height:1.3}
+.risks {margin:2.1em 0 1.65em;font-variant-numeric:tabular-nums;border-collapse:collapse;table-layout:fixed;width:100%;line-height:1.3}
 .risks th {text-align:left;font-weight:500}
 .risks th,.risks td {padding:0;vertical-align:top}
 .risks .unit {display:none}
-.risks thead th:first-child {width:17%}
-.risks thead th:nth-child(2) {width:8%}
-.risks thead th:nth-child(3) {width:11%}
-.risks thead th:nth-child(4) {width:25%}
+.risks thead th:first-child {width:16%}
+.risks thead th:nth-child(2) {width:7%}
+.risks thead th:nth-child(3) {width:10%}
+.risks thead th:nth-child(4) {width:21%}
 .risks th:not(:last-child),.risks td:not(:last-child) {padding-right:1.35em}
 .risks thead th {font-size:.92em;color:var(--secondary);padding-bottom:1.3em}
 .risks tbody th {font-size:1.06em;letter-spacing:-.02em}
@@ -74,6 +74,8 @@ footer {color:var(--secondary);align-items:end;gap:1.4em;font-size:max(14px,.805
 .risks tbody tr:not(:last-child) > * {padding-bottom:.9em}
 .risks tbody tr:first-child {color:var(--green)}
 .risks tbody tr:first-child td:nth-child(-n+3) {font-weight:500}
+.naming-note {margin-bottom:1.75em;max-width:62em}
+.naming-note a {color:var(--green)}
 .identity {background:#e8f5ed}
 .specimen {margin:0 0 2.7em;padding-right:10%}
 .lockup {width:47%}
@@ -98,6 +100,10 @@ footer {color:var(--secondary);align-items:end;gap:1.4em;font-size:max(14px,.805
 }
 @media screen and (max-width:920px) {
   .risks {font-size:15px}
+  .risks thead th:first-child {width:18%}
+  .risks thead th:nth-child(2) {width:8%}
+  .risks thead th:nth-child(3) {width:11%}
+  .risks thead th:nth-child(4) {width:23%}
   .risks tbody th {font-size:1em}
   h1,h2 {font-size:18px}
   .survey-head {display:block}
@@ -178,7 +184,8 @@ footer {color:var(--secondary);align-items:end;gap:1.4em;font-size:max(14px,.805
   .scores strong {margin-top:.6em}
   .scores small {margin-top:.5em}
   h2 {font-size:1.4em}
-  .risks tbody tr:not(:last-child) {height:4.15em}
+  .risks tbody tr:not(:last-child) {height:3.85em}
+  .naming-note {margin-bottom:18px}
   .risks {margin-bottom:26px}
   .specimen {margin:1.3em 0 4.5em}
   .tag img {width:11em}

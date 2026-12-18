@@ -10,7 +10,7 @@
   <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
   <link rel="preload" href="assets/cyrillic.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="report.css?v=4">
+  <link rel="stylesheet" href="report.css?v=5">
 </head>
 <body>
 <main>
@@ -18,7 +18,7 @@
   <div class="page">
     <header>
       <img class="brand" src="assets/mark.svg" alt="Номерок" width="32" height="32">
-      <a class="pdf" href="nomerok-report.pdf?v=4" download>Скачать PDF</a>
+      <a class="pdf" href="nomerok-report.pdf?v=5" download>Скачать PDF</a>
     </header>
     <div class="survey">
       <div class="survey-head">
@@ -39,17 +39,18 @@
   <div class="page">
     <h2 id="compare">Сравнение названий</h2>
     <table class="risks" aria-labelledby="compare">
-      <thead><tr><th scope="col">Название</th><th scope="col">Букв</th><th scope="col">Слогов</th><th scope="col">Значение</th><th scope="col">Оценка</th></tr></thead>
+      <thead><tr><th scope="col">Название</th><th scope="col">Букв</th><th scope="col">Слогов</th><th scope="col">Значение</th><th scope="col">Оценка и риски</th></tr></thead>
       <tbody>
-        <tr><th scope="row">Номерок</th><td>7<span class="unit"> букв</span></td><td>3<span class="unit"> слога</span></td><td>Гостиничный номер, бирка на ключе</td><td>Указывает на отель без перевода и расшифровки.</td></tr>
-        <tr><th scope="row">Всеброни.ру</th><td>10<span class="unit"> букв</span></td><td>4 или 6<span class="unit"> слогов</span></td><td>Все бронирования в одном месте</td><td>Похоже на сайт бронирования для гостей.</td></tr>
-        <tr><th scope="row">Сутоки</th><td>6<span class="unit"> букв</span></td><td>3<span class="unit"> слога</span></td><td>Посуточная аренда</td><td>На слух легко спутать со словом «сутки».</td></tr>
-        <tr><th scope="row">Румрум</th><td>6<span class="unit"> букв</span></td><td>2<span class="unit"> слога</span></td><td>Гостиничный номер (англ. room)</td><td>Повтор звучит слишком игриво для деловой переписки.</td></tr>
-        <tr><th scope="row">Хостлайн</th><td>8<span class="unit"> букв</span></td><td>2<span class="unit"> слога</span></td><td>Связь с владельцем жилья</td><td>Напоминает службу поддержки хостинга.</td></tr>
-        <tr><th scope="row">РМК</th><td>3<span class="unit"> буквы</span></td><td>3<span class="unit"> слога</span></td><td>Российский менеджер каналов</td><td>Требует расшифровки. Звучит как код старой учётной системы.</td></tr>
+        <tr><th scope="row">Номерок</th><td>7<span class="unit"> букв</span></td><td>3<span class="unit"> слога</span></td><td>Гостиничный номер, бирка на ключе</td><td>Связь с отелем понятна без расшифровки. Словарь macOS принял слово без исправлений.</td></tr>
+        <tr><th scope="row">Всеброни.ру</th><td>10<span class="unit"> букв</span></td><td>4 или 6<span class="unit"> слогов</span></td><td>Все бронирования в одном месте</td><td>Похоже на сайт для гостей. При диктовке адреса неясно, писать «ру» или «ru».</td></tr>
+        <tr><th scope="row">Сутоки</th><td>6<span class="unit"> букв</span></td><td>3<span class="unit"> слога</span></td><td>Посуточная аренда</td><td>На слух легко пропустить «о» после «т». Словарь macOS предложил автозамену на «Сутки».</td></tr>
+        <tr><th scope="row">Румрум</th><td>6<span class="unit"> букв</span></td><td>2<span class="unit"> слога</span></td><td>Гостиничный номер (англ. room)</td><td>Повтор звучит игриво. При поиске «Румрум» могут написать раздельно или латиницей.</td></tr>
+        <tr><th scope="row">Хостлайн</th><td>8<span class="unit"> букв</span></td><td>2<span class="unit"> слога</span></td><td>Связь с владельцем жилья</td><td>«Хост» и «лайн» вместе звучат как название службы поддержки хостинг-провайдера.</td></tr>
+        <tr><th scope="row">РМК</th><td>3<span class="unit"> буквы</span></td><td>3<span class="unit"> слога</span></td><td>Российский менеджер каналов</td><td>Похоже на код старой учётной системы. Без расшифровки теряется связь с отелями.</td></tr>
       </tbody>
     </table>
-    <footer><p>В «эр-эм-ка» и «но-ме-ро́к» по три слога. В названии «Всеброни.ру» четыре слога без слова «точка» и шесть с ним.</p><span class="number">2 / 3</span></footer>
+    <p class="naming-note">В основе «Номерка» простое слово из повседневной речи. Тот же приём используют <a href="https://yandex.ru/company/news/01-28-06-2024">«Яндекс Лавка»</a> и <a href="https://ostrovok.ru/about/">«Островок»</a>.</p>
+    <footer><p>В «эр-эм-ка» и «но-ме-ро́к» по три слога. У «Всеброни.ру» четыре слога без слова «точка» и шесть с ним.</p><span class="number">2 / 3</span></footer>
   </div>
 </section>
 <section class="identity" aria-label="Логотип и запоминаемость названия">
