@@ -2,172 +2,105 @@
 <html lang="ru">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <meta name="theme-color" content="#f8f8f4">
-  <meta name="robots" content="noindex, nofollow">
-  <title>Номерок. Как мы выбирали название</title>
-  <meta name="description" content="Шесть названий для гостиничного сервиса, семнадцать точек в логотипе и эксперимент о том, как люди запоминают бренды.">
-  <link rel="icon" type="image/svg+xml" href="./assets/mark.svg">
-  <link rel="preload" href="./assets/cyrillic.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="preload" href="./assets/latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="./style.css">
-  <script defer src="./story.js"></script>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex,nofollow">
+  <meta name="theme-color" content="#ffffff">
+  <title>Номерок. Отчёт о выборе названия</title>
+  <meta name="description" content="Рекомендация для менеджера каналов, сравнение шести названий, результаты исследований и спецификация логотипа.">
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="report.css">
 </head>
 <body>
-  <a class="skip" href="#names">К сравнению названий</a>
-  <header id="start" class="cover">
-    <picture>
-      <source media="(max-width: 740px) and (max-aspect-ratio: 1/1)" srcset="./assets/room-tall.webp">
-      <img class="photo" src="./assets/room.webp" fetchpriority="high" alt="Ключ с зелёной биркой от номера 307">
-    </picture>
-    <div class="wrap inside">
-      <div class="mast">
-        <div class="folio"><img src="./assets/key.svg" width="36" height="26" alt="">История названия</div>
-        <button class="menu" aria-expanded="false" aria-controls="chapters">Разделы</button>
-        <nav id="chapters" aria-label="Разделы">
-          <a href="#names">Варианты</a>
-          <a href="#sign">Логотип</a>
-          <a href="#study">Исследование</a>
-          <a href="#sources">Источники</a>
-        </nav>
-      </div>
-      <div class="intro">
-        <h1><img src="./assets/nomerok.svg" width="641" height="155" alt="Номерок"></h1>
-        <p>Как мы назвали сервис, который собирает брони отеля с разных площадок</p>
-      </div>
-      <a class="begin" href="#names">Читать историю</a>
+<main>
+<section class="summary" aria-labelledby="outcome">
+  <div class="page">
+    <header>
+      <span class="byline"><img src="assets/mark.svg" alt="" width="34" height="34">Выбор названия</span>
+      <a class="pdf" href="nomerok-report.pdf" download>Скачать PDF</a>
+      <span class="print-only">Менеджер каналов для отелей и УК</span>
+    </header>
+    <div class="intro">
+      <h1 id="outcome">Рекомендуем <em>«Номерок»</em></h1>
+      <p>В «Номерке» три слога, как и в РМК. Слово «номер» связывает сервис с отелями, а бирка на ключе даёт образ для логотипа.</p>
     </div>
-  </header>
-  <main>
-    <section class="wrap chapter names" id="names" aria-labelledby="name-title">
-      <div class="lead">
-        <h2 id="name-title">Проверка <br>на слух</h2>
-        <p>Гость приехал раньше времени. Администратор просит коллегу проверить бронь. Какое из шести названий естественнее звучит в разговоре?</p>
+    <div class="survey">
+      <div class="survey-head">
+        <h2>Оценка названий для менеджера каналов</h2>
+        <p>Данные условные. Опрос не проводился.</p>
       </div>
-      <div class="try">
-        <div class="choices" role="group" aria-label="Подставить название в разговор" id="options">
-          <button aria-pressed="true">Номерок</button>
-          <button aria-pressed="false">РМК</button>
-          <button aria-pressed="false">Всеброни.ру</button>
-          <button aria-pressed="false">Сутоки</button>
-          <button aria-pressed="false">Румрум</button>
-          <button aria-pressed="false">Хостлайн</button>
-        </div>
-        <div class="phrase" aria-live="polite" aria-atomic="true">
-          <div class="room-digits" aria-hidden="true"></div>
-          <p class="quote">Проверь, пожалуйста,<br>бронь <span id="usage">в «Номерке»</span></p>
-          <p class="reason" id="reason">Гость бронирует номер. На ключе висит номерок. Из одного слова получились и название, и знак.</p>
-        </div>
-      </div>
-    </section>
-    <section class="sound" aria-labelledby="sound-title">
-      <div class="wrap chapter">
-        <div class="lead">
-          <h2 id="sound-title">РМК короче <br>только на письме</h2>
-          <p>За тремя буквами стоит «Российский менеджер каналов». Звучит как индекс старой учётной системы. А если произнести РМК вслух, получится столько же слогов, сколько в «Номерке».</p>
-        </div>
-        <div class="syllables" aria-label="Сравнить произношение по слогам">
-          <div aria-label="Но-ме-ро́к, семь букв"><span>Но</span><span>ме</span><span>ро́к</span><small>7 букв</small></div>
-          <div aria-label="Эр-эм-ка, три буквы"><span>Эр</span><span>эм</span><span>ка</span><small>3 буквы</small></div>
-        </div>
-      </div>
-    </section>
-    <section class="identity" id="sign" aria-labelledby="sign-title">
-      <div class="wrap chapter design">
-        <div class="drawing">
-          <div class="specimen">
-            <svg id="symbol" viewBox="0 0 256 256" role="img" aria-label="Гостиничная бирка из семнадцати точек"></svg>
-            <div class="lockup" hidden>
-              <img src="./assets/nomerok.svg" width="641" height="155" alt="Номерок">
-              <div class="dimensions" aria-hidden="true"><span><b>120 px</b></span><span><b>121 px</b></span></div>
-            </div>
-          </div>
-          <div class="drawing-choices" id="shapes" role="group" aria-label="Показать знак">
-            <button aria-pressed="true">Бирка</button>
-            <button aria-pressed="false">Ключ</button>
-            <button aria-pressed="false">307</button>
-            <button aria-pressed="false">Логотип</button>
-          </div>
-        </div>
-        <div class="anatomy">
-          <h2 id="sign-title">Как устроен <br>знак</h2>
-          <div class="spec" aria-live="polite" aria-atomic="true">
-            <h3 id="measure">17 точек в сетке 7 × 7</h3>
-            <p id="construction">Просвет вверху бирки оставили под кольцо. К краям точки сжимаются и поворачиваются, как на выпуклой бирке.</p>
-          </div>
-          <label class="reveal"><input type="checkbox" id="grid"><span class="switch" aria-hidden="true"></span><span id="mode-label">Показать сетку</span></label>
-        </div>
-      </div>
-    </section>
-    <section class="memory" id="study" aria-labelledby="study-title">
-      <div class="wrap chapter">
-        <div class="lead">
-          <h2 id="study-title">Что осталось <br>в памяти</h2>
-          <p>В Португалии участникам эксперимента на 15 секунд показали десять вымышленных брендов. У каждой группы была своя версия одного из названий.</p>
-        </div>
-        <div class="metrics" id="metrics" role="group" aria-label="Показатель из исследования">
-          <button aria-pressed="true">Вспомнили</button>
-          <button aria-pressed="false">Узнали</button>
-          <button aria-pressed="false">Связали с товаром</button>
-        </div>
-        <div id="results" aria-live="polite" aria-atomic="true">
-          <p class="definition" id="definition">Сколько участников назвали бренд по памяти, без подсказки</p>
-          <div class="plots">
-            <figure><div class="matrix"></div><figcaption><strong>40%</strong>Слово с рисунком</figcaption></figure>
-            <figure><div class="matrix"></div><figcaption><strong>32%</strong>Слово без рисунка</figcaption></figure>
-            <figure><div class="matrix"></div><figcaption><strong>3%</strong>Набор букв</figcaption></figure>
-          </div>
-        </div>
-        <div class="notes">
-          <p>Каждая точка обозначает один процентный пункт. Здесь показаны три группы из <a href="https://www.sciencedirect.com/science/article/pii/S0148296323003028" target="_blank" rel="noopener noreferrer">таблицы 2</a>.</p>
-          <p>Например, одной группе показали TOMATE с рисунком помидора, другой только слово, третьей буквы MTE. «Номерок» в этом исследовании не участвовал.</p>
-        </div>
-      </div>
-    </section>
-    <section class="wrap chapter check" id="test" aria-labelledby="test-title">
-      <div class="lead">
-        <h2 id="test-title">Почему <br>«Номерок»</h2>
-        <div>
-          <p>Выбрали слово, в котором слышен гостиничный номер и видна бирка от ключа. Но у кого-то номерок может ассоциироваться с гардеробом. Эту догадку стоит проверить с отельерами.</p>
-          <button class="open-vote" aria-haspopup="dialog" aria-controls="poll">Посмотреть пример опроса</button>
-        </div>
-      </div>
-      <dialog id="poll" aria-labelledby="poll-title" aria-describedby="disclosure">
-        <div class="poll-inner">
-          <form method="dialog"><button class="close" aria-label="Закрыть пример опроса" autofocus>Закрыть</button></form>
-          <p id="disclosure">Макет опроса. Все проценты условные.</p>
-          <h3 id="poll-title">Подходит ли это название сервису для отелей?</h3>
-          <div class="ballots"></div>
-          <p>Каждое название оценивают отдельно. Яркие точки показывают долю ответов «да» в примере.</p>
-        </div>
-      </dialog>
-    </section>
-    <section class="finish" aria-label="Выбранное название">
-      <div class="wrap">
-        <img src="./assets/nomerok.svg" width="641" height="155" alt="Номерок">
+      <div class="candidates"><figure><figcaption>Номерок</figcaption><svg class="dots" aria-hidden="true" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg"><circle cx="5" cy="95" r="4.15" class="on"/><circle cx="15" cy="95" r="4.15" class="on"/><circle cx="25" cy="95" r="4.15" class="on"/><circle cx="35" cy="95" r="4.15" class="on"/><circle cx="45" cy="95" r="4.15" class="on"/><circle cx="55" cy="95" r="4.15" class="on"/><circle cx="65" cy="95" r="4.15" class="on"/><circle cx="75" cy="95" r="4.15" class="on"/><circle cx="85" cy="95" r="4.15" class="on"/><circle cx="95" cy="95" r="4.15" class="on"/><circle cx="5" cy="85" r="4.15" class="on"/><circle cx="15" cy="85" r="4.15" class="on"/><circle cx="25" cy="85" r="4.15" class="on"/><circle cx="35" cy="85" r="4.15" class="on"/><circle cx="45" cy="85" r="4.15" class="on"/><circle cx="55" cy="85" r="4.15" class="on"/><circle cx="65" cy="85" r="4.15" class="on"/><circle cx="75" cy="85" r="4.15" class="on"/><circle cx="85" cy="85" r="4.15" class="on"/><circle cx="95" cy="85" r="4.15" class="on"/><circle cx="5" cy="75" r="4.15" class="on"/><circle cx="15" cy="75" r="4.15" class="on"/><circle cx="25" cy="75" r="4.15" class="on"/><circle cx="35" cy="75" r="4.15" class="on"/><circle cx="45" cy="75" r="4.15" class="on"/><circle cx="55" cy="75" r="4.15" class="on"/><circle cx="65" cy="75" r="4.15" class="on"/><circle cx="75" cy="75" r="4.15" class="on"/><circle cx="85" cy="75" r="4.15" class="on"/><circle cx="95" cy="75" r="4.15" class="on"/><circle cx="5" cy="65" r="4.15" class="on"/><circle cx="15" cy="65" r="4.15" class="on"/><circle cx="25" cy="65" r="4.15" class="on"/><circle cx="35" cy="65" r="4.15" class="on"/><circle cx="45" cy="65" r="4.15" class="on"/><circle cx="55" cy="65" r="4.15" class="on"/><circle cx="65" cy="65" r="4.15" class="on"/><circle cx="75" cy="65" r="4.15" class="on"/><circle cx="85" cy="65" r="4.15" class="on"/><circle cx="95" cy="65" r="4.15" class="on"/><circle cx="5" cy="55" r="4.15" class="on"/><circle cx="15" cy="55" r="4.15" class="on"/><circle cx="25" cy="55" r="4.15" class="on"/><circle cx="35" cy="55" r="4.15" class="on"/><circle cx="45" cy="55" r="4.15" class="on"/><circle cx="55" cy="55" r="4.15" class="on"/><circle cx="65" cy="55" r="4.15" class="on"/><circle cx="75" cy="55" r="4.15" class="on"/><circle cx="85" cy="55" r="4.15" class="on"/><circle cx="95" cy="55" r="4.15" class="on"/><circle cx="5" cy="45" r="4.15" class="on"/><circle cx="15" cy="45" r="4.15" class="on"/><circle cx="25" cy="45" r="4.15" class="on"/><circle cx="35" cy="45" r="4.15" class="on"/><circle cx="45" cy="45" r="4.15" class="on"/><circle cx="55" cy="45" r="4.15" class="on"/><circle cx="65" cy="45" r="4.15" class="on"/><circle cx="75" cy="45" r="4.15" class="on"/><circle cx="85" cy="45" r="4.15" class="on"/><circle cx="95" cy="45" r="4.15" class="on"/><circle cx="5" cy="35" r="4.15" class="on"/><circle cx="15" cy="35" r="4.15" class="on"/><circle cx="25" cy="35" r="4.15" class="on"/><circle cx="35" cy="35" r="4.15" class="on"/><circle cx="45" cy="35" r="4.15" class="on"/><circle cx="55" cy="35" r="4.15" class="on"/><circle cx="65" cy="35" r="4.15" class="on"/><circle cx="75" cy="35" r="4.15" class="on"/><circle cx="85" cy="35" r="4.15" class="on"/><circle cx="95" cy="35" r="4.15" class="on"/><circle cx="5" cy="25" r="4.15" class="on"/><circle cx="15" cy="25" r="4.15" class="on"/><circle cx="25" cy="25" r="4.15" class="on"/><circle cx="35" cy="25" r="4.15" class="on"/><circle cx="45" cy="25" r="4.15" class="on"/><circle cx="55" cy="25" r="4.15" class="on"/><circle cx="65" cy="25" r="4.15" class="on"/><circle cx="75" cy="25" r="4.15" class="on"/><circle cx="85" cy="25" r="4.15"/><circle cx="95" cy="25" r="4.15"/><circle cx="5" cy="15" r="4.15"/><circle cx="15" cy="15" r="4.15"/><circle cx="25" cy="15" r="4.15"/><circle cx="35" cy="15" r="4.15"/><circle cx="45" cy="15" r="4.15"/><circle cx="55" cy="15" r="4.15"/><circle cx="65" cy="15" r="4.15"/><circle cx="75" cy="15" r="4.15"/><circle cx="85" cy="15" r="4.15"/><circle cx="95" cy="15" r="4.15"/><circle cx="5" cy="5" r="4.15"/><circle cx="15" cy="5" r="4.15"/><circle cx="25" cy="5" r="4.15"/><circle cx="35" cy="5" r="4.15"/><circle cx="45" cy="5" r="4.15"/><circle cx="55" cy="5" r="4.15"/><circle cx="65" cy="5" r="4.15"/><circle cx="75" cy="5" r="4.15"/><circle cx="85" cy="5" r="4.15"/><circle cx="95" cy="5" r="4.15"/></svg><div class="scores"><strong>78%</strong><span>за</span><small>22% против</small></div></figure>
+<figure><figcaption>Всеброни.ру</figcaption><svg class="dots" aria-hidden="true" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg"><circle cx="5" cy="95" r="4.15" class="on"/><circle cx="15" cy="95" r="4.15" class="on"/><circle cx="25" cy="95" r="4.15" class="on"/><circle cx="35" cy="95" r="4.15" class="on"/><circle cx="45" cy="95" r="4.15" class="on"/><circle cx="55" cy="95" r="4.15" class="on"/><circle cx="65" cy="95" r="4.15" class="on"/><circle cx="75" cy="95" r="4.15" class="on"/><circle cx="85" cy="95" r="4.15" class="on"/><circle cx="95" cy="95" r="4.15" class="on"/><circle cx="5" cy="85" r="4.15" class="on"/><circle cx="15" cy="85" r="4.15" class="on"/><circle cx="25" cy="85" r="4.15" class="on"/><circle cx="35" cy="85" r="4.15" class="on"/><circle cx="45" cy="85" r="4.15" class="on"/><circle cx="55" cy="85" r="4.15" class="on"/><circle cx="65" cy="85" r="4.15" class="on"/><circle cx="75" cy="85" r="4.15" class="on"/><circle cx="85" cy="85" r="4.15" class="on"/><circle cx="95" cy="85" r="4.15" class="on"/><circle cx="5" cy="75" r="4.15" class="on"/><circle cx="15" cy="75" r="4.15" class="on"/><circle cx="25" cy="75" r="4.15" class="on"/><circle cx="35" cy="75" r="4.15" class="on"/><circle cx="45" cy="75" r="4.15" class="on"/><circle cx="55" cy="75" r="4.15" class="on"/><circle cx="65" cy="75" r="4.15" class="on"/><circle cx="75" cy="75" r="4.15" class="on"/><circle cx="85" cy="75" r="4.15" class="on"/><circle cx="95" cy="75" r="4.15" class="on"/><circle cx="5" cy="65" r="4.15" class="on"/><circle cx="15" cy="65" r="4.15" class="on"/><circle cx="25" cy="65" r="4.15" class="on"/><circle cx="35" cy="65" r="4.15" class="on"/><circle cx="45" cy="65" r="4.15" class="on"/><circle cx="55" cy="65" r="4.15" class="on"/><circle cx="65" cy="65" r="4.15" class="on"/><circle cx="75" cy="65" r="4.15" class="on"/><circle cx="85" cy="65" r="4.15" class="on"/><circle cx="95" cy="65" r="4.15" class="on"/><circle cx="5" cy="55" r="4.15" class="on"/><circle cx="15" cy="55" r="4.15" class="on"/><circle cx="25" cy="55" r="4.15" class="on"/><circle cx="35" cy="55" r="4.15" class="on"/><circle cx="45" cy="55" r="4.15" class="on"/><circle cx="55" cy="55" r="4.15" class="on"/><circle cx="65" cy="55" r="4.15"/><circle cx="75" cy="55" r="4.15"/><circle cx="85" cy="55" r="4.15"/><circle cx="95" cy="55" r="4.15"/><circle cx="5" cy="45" r="4.15"/><circle cx="15" cy="45" r="4.15"/><circle cx="25" cy="45" r="4.15"/><circle cx="35" cy="45" r="4.15"/><circle cx="45" cy="45" r="4.15"/><circle cx="55" cy="45" r="4.15"/><circle cx="65" cy="45" r="4.15"/><circle cx="75" cy="45" r="4.15"/><circle cx="85" cy="45" r="4.15"/><circle cx="95" cy="45" r="4.15"/><circle cx="5" cy="35" r="4.15"/><circle cx="15" cy="35" r="4.15"/><circle cx="25" cy="35" r="4.15"/><circle cx="35" cy="35" r="4.15"/><circle cx="45" cy="35" r="4.15"/><circle cx="55" cy="35" r="4.15"/><circle cx="65" cy="35" r="4.15"/><circle cx="75" cy="35" r="4.15"/><circle cx="85" cy="35" r="4.15"/><circle cx="95" cy="35" r="4.15"/><circle cx="5" cy="25" r="4.15"/><circle cx="15" cy="25" r="4.15"/><circle cx="25" cy="25" r="4.15"/><circle cx="35" cy="25" r="4.15"/><circle cx="45" cy="25" r="4.15"/><circle cx="55" cy="25" r="4.15"/><circle cx="65" cy="25" r="4.15"/><circle cx="75" cy="25" r="4.15"/><circle cx="85" cy="25" r="4.15"/><circle cx="95" cy="25" r="4.15"/><circle cx="5" cy="15" r="4.15"/><circle cx="15" cy="15" r="4.15"/><circle cx="25" cy="15" r="4.15"/><circle cx="35" cy="15" r="4.15"/><circle cx="45" cy="15" r="4.15"/><circle cx="55" cy="15" r="4.15"/><circle cx="65" cy="15" r="4.15"/><circle cx="75" cy="15" r="4.15"/><circle cx="85" cy="15" r="4.15"/><circle cx="95" cy="15" r="4.15"/><circle cx="5" cy="5" r="4.15"/><circle cx="15" cy="5" r="4.15"/><circle cx="25" cy="5" r="4.15"/><circle cx="35" cy="5" r="4.15"/><circle cx="45" cy="5" r="4.15"/><circle cx="55" cy="5" r="4.15"/><circle cx="65" cy="5" r="4.15"/><circle cx="75" cy="5" r="4.15"/><circle cx="85" cy="5" r="4.15"/><circle cx="95" cy="5" r="4.15"/></svg><div class="scores"><strong>46%</strong><span>за</span><small>54% против</small></div></figure>
+<figure><figcaption>Сутоки</figcaption><svg class="dots" aria-hidden="true" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg"><circle cx="5" cy="95" r="4.15" class="on"/><circle cx="15" cy="95" r="4.15" class="on"/><circle cx="25" cy="95" r="4.15" class="on"/><circle cx="35" cy="95" r="4.15" class="on"/><circle cx="45" cy="95" r="4.15" class="on"/><circle cx="55" cy="95" r="4.15" class="on"/><circle cx="65" cy="95" r="4.15" class="on"/><circle cx="75" cy="95" r="4.15" class="on"/><circle cx="85" cy="95" r="4.15" class="on"/><circle cx="95" cy="95" r="4.15" class="on"/><circle cx="5" cy="85" r="4.15" class="on"/><circle cx="15" cy="85" r="4.15" class="on"/><circle cx="25" cy="85" r="4.15" class="on"/><circle cx="35" cy="85" r="4.15" class="on"/><circle cx="45" cy="85" r="4.15" class="on"/><circle cx="55" cy="85" r="4.15" class="on"/><circle cx="65" cy="85" r="4.15" class="on"/><circle cx="75" cy="85" r="4.15" class="on"/><circle cx="85" cy="85" r="4.15" class="on"/><circle cx="95" cy="85" r="4.15" class="on"/><circle cx="5" cy="75" r="4.15" class="on"/><circle cx="15" cy="75" r="4.15" class="on"/><circle cx="25" cy="75" r="4.15" class="on"/><circle cx="35" cy="75" r="4.15" class="on"/><circle cx="45" cy="75" r="4.15" class="on"/><circle cx="55" cy="75" r="4.15" class="on"/><circle cx="65" cy="75" r="4.15" class="on"/><circle cx="75" cy="75" r="4.15" class="on"/><circle cx="85" cy="75" r="4.15" class="on"/><circle cx="95" cy="75" r="4.15" class="on"/><circle cx="5" cy="65" r="4.15" class="on"/><circle cx="15" cy="65" r="4.15" class="on"/><circle cx="25" cy="65" r="4.15" class="on"/><circle cx="35" cy="65" r="4.15" class="on"/><circle cx="45" cy="65" r="4.15" class="on"/><circle cx="55" cy="65" r="4.15" class="on"/><circle cx="65" cy="65" r="4.15" class="on"/><circle cx="75" cy="65" r="4.15" class="on"/><circle cx="85" cy="65" r="4.15" class="on"/><circle cx="95" cy="65" r="4.15" class="on"/><circle cx="5" cy="55" r="4.15" class="on"/><circle cx="15" cy="55" r="4.15"/><circle cx="25" cy="55" r="4.15"/><circle cx="35" cy="55" r="4.15"/><circle cx="45" cy="55" r="4.15"/><circle cx="55" cy="55" r="4.15"/><circle cx="65" cy="55" r="4.15"/><circle cx="75" cy="55" r="4.15"/><circle cx="85" cy="55" r="4.15"/><circle cx="95" cy="55" r="4.15"/><circle cx="5" cy="45" r="4.15"/><circle cx="15" cy="45" r="4.15"/><circle cx="25" cy="45" r="4.15"/><circle cx="35" cy="45" r="4.15"/><circle cx="45" cy="45" r="4.15"/><circle cx="55" cy="45" r="4.15"/><circle cx="65" cy="45" r="4.15"/><circle cx="75" cy="45" r="4.15"/><circle cx="85" cy="45" r="4.15"/><circle cx="95" cy="45" r="4.15"/><circle cx="5" cy="35" r="4.15"/><circle cx="15" cy="35" r="4.15"/><circle cx="25" cy="35" r="4.15"/><circle cx="35" cy="35" r="4.15"/><circle cx="45" cy="35" r="4.15"/><circle cx="55" cy="35" r="4.15"/><circle cx="65" cy="35" r="4.15"/><circle cx="75" cy="35" r="4.15"/><circle cx="85" cy="35" r="4.15"/><circle cx="95" cy="35" r="4.15"/><circle cx="5" cy="25" r="4.15"/><circle cx="15" cy="25" r="4.15"/><circle cx="25" cy="25" r="4.15"/><circle cx="35" cy="25" r="4.15"/><circle cx="45" cy="25" r="4.15"/><circle cx="55" cy="25" r="4.15"/><circle cx="65" cy="25" r="4.15"/><circle cx="75" cy="25" r="4.15"/><circle cx="85" cy="25" r="4.15"/><circle cx="95" cy="25" r="4.15"/><circle cx="5" cy="15" r="4.15"/><circle cx="15" cy="15" r="4.15"/><circle cx="25" cy="15" r="4.15"/><circle cx="35" cy="15" r="4.15"/><circle cx="45" cy="15" r="4.15"/><circle cx="55" cy="15" r="4.15"/><circle cx="65" cy="15" r="4.15"/><circle cx="75" cy="15" r="4.15"/><circle cx="85" cy="15" r="4.15"/><circle cx="95" cy="15" r="4.15"/><circle cx="5" cy="5" r="4.15"/><circle cx="15" cy="5" r="4.15"/><circle cx="25" cy="5" r="4.15"/><circle cx="35" cy="5" r="4.15"/><circle cx="45" cy="5" r="4.15"/><circle cx="55" cy="5" r="4.15"/><circle cx="65" cy="5" r="4.15"/><circle cx="75" cy="5" r="4.15"/><circle cx="85" cy="5" r="4.15"/><circle cx="95" cy="5" r="4.15"/></svg><div class="scores"><strong>41%</strong><span>за</span><small>59% против</small></div></figure>
+<figure><figcaption>Румрум</figcaption><svg class="dots" aria-hidden="true" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg"><circle cx="5" cy="95" r="4.15" class="on"/><circle cx="15" cy="95" r="4.15" class="on"/><circle cx="25" cy="95" r="4.15" class="on"/><circle cx="35" cy="95" r="4.15" class="on"/><circle cx="45" cy="95" r="4.15" class="on"/><circle cx="55" cy="95" r="4.15" class="on"/><circle cx="65" cy="95" r="4.15" class="on"/><circle cx="75" cy="95" r="4.15" class="on"/><circle cx="85" cy="95" r="4.15" class="on"/><circle cx="95" cy="95" r="4.15" class="on"/><circle cx="5" cy="85" r="4.15" class="on"/><circle cx="15" cy="85" r="4.15" class="on"/><circle cx="25" cy="85" r="4.15" class="on"/><circle cx="35" cy="85" r="4.15" class="on"/><circle cx="45" cy="85" r="4.15" class="on"/><circle cx="55" cy="85" r="4.15" class="on"/><circle cx="65" cy="85" r="4.15" class="on"/><circle cx="75" cy="85" r="4.15" class="on"/><circle cx="85" cy="85" r="4.15" class="on"/><circle cx="95" cy="85" r="4.15" class="on"/><circle cx="5" cy="75" r="4.15" class="on"/><circle cx="15" cy="75" r="4.15" class="on"/><circle cx="25" cy="75" r="4.15" class="on"/><circle cx="35" cy="75" r="4.15" class="on"/><circle cx="45" cy="75" r="4.15" class="on"/><circle cx="55" cy="75" r="4.15" class="on"/><circle cx="65" cy="75" r="4.15" class="on"/><circle cx="75" cy="75" r="4.15" class="on"/><circle cx="85" cy="75" r="4.15" class="on"/><circle cx="95" cy="75" r="4.15" class="on"/><circle cx="5" cy="65" r="4.15" class="on"/><circle cx="15" cy="65" r="4.15" class="on"/><circle cx="25" cy="65" r="4.15" class="on"/><circle cx="35" cy="65" r="4.15" class="on"/><circle cx="45" cy="65" r="4.15" class="on"/><circle cx="55" cy="65" r="4.15" class="on"/><circle cx="65" cy="65" r="4.15"/><circle cx="75" cy="65" r="4.15"/><circle cx="85" cy="65" r="4.15"/><circle cx="95" cy="65" r="4.15"/><circle cx="5" cy="55" r="4.15"/><circle cx="15" cy="55" r="4.15"/><circle cx="25" cy="55" r="4.15"/><circle cx="35" cy="55" r="4.15"/><circle cx="45" cy="55" r="4.15"/><circle cx="55" cy="55" r="4.15"/><circle cx="65" cy="55" r="4.15"/><circle cx="75" cy="55" r="4.15"/><circle cx="85" cy="55" r="4.15"/><circle cx="95" cy="55" r="4.15"/><circle cx="5" cy="45" r="4.15"/><circle cx="15" cy="45" r="4.15"/><circle cx="25" cy="45" r="4.15"/><circle cx="35" cy="45" r="4.15"/><circle cx="45" cy="45" r="4.15"/><circle cx="55" cy="45" r="4.15"/><circle cx="65" cy="45" r="4.15"/><circle cx="75" cy="45" r="4.15"/><circle cx="85" cy="45" r="4.15"/><circle cx="95" cy="45" r="4.15"/><circle cx="5" cy="35" r="4.15"/><circle cx="15" cy="35" r="4.15"/><circle cx="25" cy="35" r="4.15"/><circle cx="35" cy="35" r="4.15"/><circle cx="45" cy="35" r="4.15"/><circle cx="55" cy="35" r="4.15"/><circle cx="65" cy="35" r="4.15"/><circle cx="75" cy="35" r="4.15"/><circle cx="85" cy="35" r="4.15"/><circle cx="95" cy="35" r="4.15"/><circle cx="5" cy="25" r="4.15"/><circle cx="15" cy="25" r="4.15"/><circle cx="25" cy="25" r="4.15"/><circle cx="35" cy="25" r="4.15"/><circle cx="45" cy="25" r="4.15"/><circle cx="55" cy="25" r="4.15"/><circle cx="65" cy="25" r="4.15"/><circle cx="75" cy="25" r="4.15"/><circle cx="85" cy="25" r="4.15"/><circle cx="95" cy="25" r="4.15"/><circle cx="5" cy="15" r="4.15"/><circle cx="15" cy="15" r="4.15"/><circle cx="25" cy="15" r="4.15"/><circle cx="35" cy="15" r="4.15"/><circle cx="45" cy="15" r="4.15"/><circle cx="55" cy="15" r="4.15"/><circle cx="65" cy="15" r="4.15"/><circle cx="75" cy="15" r="4.15"/><circle cx="85" cy="15" r="4.15"/><circle cx="95" cy="15" r="4.15"/><circle cx="5" cy="5" r="4.15"/><circle cx="15" cy="5" r="4.15"/><circle cx="25" cy="5" r="4.15"/><circle cx="35" cy="5" r="4.15"/><circle cx="45" cy="5" r="4.15"/><circle cx="55" cy="5" r="4.15"/><circle cx="65" cy="5" r="4.15"/><circle cx="75" cy="5" r="4.15"/><circle cx="85" cy="5" r="4.15"/><circle cx="95" cy="5" r="4.15"/></svg><div class="scores"><strong>36%</strong><span>за</span><small>64% против</small></div></figure>
+<figure><figcaption>Хостлайн</figcaption><svg class="dots" aria-hidden="true" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg"><circle cx="5" cy="95" r="4.15" class="on"/><circle cx="15" cy="95" r="4.15" class="on"/><circle cx="25" cy="95" r="4.15" class="on"/><circle cx="35" cy="95" r="4.15" class="on"/><circle cx="45" cy="95" r="4.15" class="on"/><circle cx="55" cy="95" r="4.15" class="on"/><circle cx="65" cy="95" r="4.15" class="on"/><circle cx="75" cy="95" r="4.15" class="on"/><circle cx="85" cy="95" r="4.15" class="on"/><circle cx="95" cy="95" r="4.15" class="on"/><circle cx="5" cy="85" r="4.15" class="on"/><circle cx="15" cy="85" r="4.15" class="on"/><circle cx="25" cy="85" r="4.15" class="on"/><circle cx="35" cy="85" r="4.15" class="on"/><circle cx="45" cy="85" r="4.15" class="on"/><circle cx="55" cy="85" r="4.15" class="on"/><circle cx="65" cy="85" r="4.15" class="on"/><circle cx="75" cy="85" r="4.15" class="on"/><circle cx="85" cy="85" r="4.15" class="on"/><circle cx="95" cy="85" r="4.15" class="on"/><circle cx="5" cy="75" r="4.15" class="on"/><circle cx="15" cy="75" r="4.15" class="on"/><circle cx="25" cy="75" r="4.15" class="on"/><circle cx="35" cy="75" r="4.15" class="on"/><circle cx="45" cy="75" r="4.15" class="on"/><circle cx="55" cy="75" r="4.15" class="on"/><circle cx="65" cy="75" r="4.15" class="on"/><circle cx="75" cy="75" r="4.15" class="on"/><circle cx="85" cy="75" r="4.15" class="on"/><circle cx="95" cy="75" r="4.15" class="on"/><circle cx="5" cy="65" r="4.15" class="on"/><circle cx="15" cy="65" r="4.15" class="on"/><circle cx="25" cy="65" r="4.15"/><circle cx="35" cy="65" r="4.15"/><circle cx="45" cy="65" r="4.15"/><circle cx="55" cy="65" r="4.15"/><circle cx="65" cy="65" r="4.15"/><circle cx="75" cy="65" r="4.15"/><circle cx="85" cy="65" r="4.15"/><circle cx="95" cy="65" r="4.15"/><circle cx="5" cy="55" r="4.15"/><circle cx="15" cy="55" r="4.15"/><circle cx="25" cy="55" r="4.15"/><circle cx="35" cy="55" r="4.15"/><circle cx="45" cy="55" r="4.15"/><circle cx="55" cy="55" r="4.15"/><circle cx="65" cy="55" r="4.15"/><circle cx="75" cy="55" r="4.15"/><circle cx="85" cy="55" r="4.15"/><circle cx="95" cy="55" r="4.15"/><circle cx="5" cy="45" r="4.15"/><circle cx="15" cy="45" r="4.15"/><circle cx="25" cy="45" r="4.15"/><circle cx="35" cy="45" r="4.15"/><circle cx="45" cy="45" r="4.15"/><circle cx="55" cy="45" r="4.15"/><circle cx="65" cy="45" r="4.15"/><circle cx="75" cy="45" r="4.15"/><circle cx="85" cy="45" r="4.15"/><circle cx="95" cy="45" r="4.15"/><circle cx="5" cy="35" r="4.15"/><circle cx="15" cy="35" r="4.15"/><circle cx="25" cy="35" r="4.15"/><circle cx="35" cy="35" r="4.15"/><circle cx="45" cy="35" r="4.15"/><circle cx="55" cy="35" r="4.15"/><circle cx="65" cy="35" r="4.15"/><circle cx="75" cy="35" r="4.15"/><circle cx="85" cy="35" r="4.15"/><circle cx="95" cy="35" r="4.15"/><circle cx="5" cy="25" r="4.15"/><circle cx="15" cy="25" r="4.15"/><circle cx="25" cy="25" r="4.15"/><circle cx="35" cy="25" r="4.15"/><circle cx="45" cy="25" r="4.15"/><circle cx="55" cy="25" r="4.15"/><circle cx="65" cy="25" r="4.15"/><circle cx="75" cy="25" r="4.15"/><circle cx="85" cy="25" r="4.15"/><circle cx="95" cy="25" r="4.15"/><circle cx="5" cy="15" r="4.15"/><circle cx="15" cy="15" r="4.15"/><circle cx="25" cy="15" r="4.15"/><circle cx="35" cy="15" r="4.15"/><circle cx="45" cy="15" r="4.15"/><circle cx="55" cy="15" r="4.15"/><circle cx="65" cy="15" r="4.15"/><circle cx="75" cy="15" r="4.15"/><circle cx="85" cy="15" r="4.15"/><circle cx="95" cy="15" r="4.15"/><circle cx="5" cy="5" r="4.15"/><circle cx="15" cy="5" r="4.15"/><circle cx="25" cy="5" r="4.15"/><circle cx="35" cy="5" r="4.15"/><circle cx="45" cy="5" r="4.15"/><circle cx="55" cy="5" r="4.15"/><circle cx="65" cy="5" r="4.15"/><circle cx="75" cy="5" r="4.15"/><circle cx="85" cy="5" r="4.15"/><circle cx="95" cy="5" r="4.15"/></svg><div class="scores"><strong>32%</strong><span>за</span><small>68% против</small></div></figure>
+<figure><figcaption>РМК</figcaption><svg class="dots" aria-hidden="true" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg"><circle cx="5" cy="95" r="4.15" class="on"/><circle cx="15" cy="95" r="4.15" class="on"/><circle cx="25" cy="95" r="4.15" class="on"/><circle cx="35" cy="95" r="4.15" class="on"/><circle cx="45" cy="95" r="4.15" class="on"/><circle cx="55" cy="95" r="4.15" class="on"/><circle cx="65" cy="95" r="4.15" class="on"/><circle cx="75" cy="95" r="4.15" class="on"/><circle cx="85" cy="95" r="4.15" class="on"/><circle cx="95" cy="95" r="4.15" class="on"/><circle cx="5" cy="85" r="4.15" class="on"/><circle cx="15" cy="85" r="4.15" class="on"/><circle cx="25" cy="85" r="4.15" class="on"/><circle cx="35" cy="85" r="4.15" class="on"/><circle cx="45" cy="85" r="4.15" class="on"/><circle cx="55" cy="85" r="4.15" class="on"/><circle cx="65" cy="85" r="4.15" class="on"/><circle cx="75" cy="85" r="4.15" class="on"/><circle cx="85" cy="85" r="4.15" class="on"/><circle cx="95" cy="85" r="4.15" class="on"/><circle cx="5" cy="75" r="4.15" class="on"/><circle cx="15" cy="75" r="4.15" class="on"/><circle cx="25" cy="75" r="4.15" class="on"/><circle cx="35" cy="75" r="4.15" class="on"/><circle cx="45" cy="75" r="4.15"/><circle cx="55" cy="75" r="4.15"/><circle cx="65" cy="75" r="4.15"/><circle cx="75" cy="75" r="4.15"/><circle cx="85" cy="75" r="4.15"/><circle cx="95" cy="75" r="4.15"/><circle cx="5" cy="65" r="4.15"/><circle cx="15" cy="65" r="4.15"/><circle cx="25" cy="65" r="4.15"/><circle cx="35" cy="65" r="4.15"/><circle cx="45" cy="65" r="4.15"/><circle cx="55" cy="65" r="4.15"/><circle cx="65" cy="65" r="4.15"/><circle cx="75" cy="65" r="4.15"/><circle cx="85" cy="65" r="4.15"/><circle cx="95" cy="65" r="4.15"/><circle cx="5" cy="55" r="4.15"/><circle cx="15" cy="55" r="4.15"/><circle cx="25" cy="55" r="4.15"/><circle cx="35" cy="55" r="4.15"/><circle cx="45" cy="55" r="4.15"/><circle cx="55" cy="55" r="4.15"/><circle cx="65" cy="55" r="4.15"/><circle cx="75" cy="55" r="4.15"/><circle cx="85" cy="55" r="4.15"/><circle cx="95" cy="55" r="4.15"/><circle cx="5" cy="45" r="4.15"/><circle cx="15" cy="45" r="4.15"/><circle cx="25" cy="45" r="4.15"/><circle cx="35" cy="45" r="4.15"/><circle cx="45" cy="45" r="4.15"/><circle cx="55" cy="45" r="4.15"/><circle cx="65" cy="45" r="4.15"/><circle cx="75" cy="45" r="4.15"/><circle cx="85" cy="45" r="4.15"/><circle cx="95" cy="45" r="4.15"/><circle cx="5" cy="35" r="4.15"/><circle cx="15" cy="35" r="4.15"/><circle cx="25" cy="35" r="4.15"/><circle cx="35" cy="35" r="4.15"/><circle cx="45" cy="35" r="4.15"/><circle cx="55" cy="35" r="4.15"/><circle cx="65" cy="35" r="4.15"/><circle cx="75" cy="35" r="4.15"/><circle cx="85" cy="35" r="4.15"/><circle cx="95" cy="35" r="4.15"/><circle cx="5" cy="25" r="4.15"/><circle cx="15" cy="25" r="4.15"/><circle cx="25" cy="25" r="4.15"/><circle cx="35" cy="25" r="4.15"/><circle cx="45" cy="25" r="4.15"/><circle cx="55" cy="25" r="4.15"/><circle cx="65" cy="25" r="4.15"/><circle cx="75" cy="25" r="4.15"/><circle cx="85" cy="25" r="4.15"/><circle cx="95" cy="25" r="4.15"/><circle cx="5" cy="15" r="4.15"/><circle cx="15" cy="15" r="4.15"/><circle cx="25" cy="15" r="4.15"/><circle cx="35" cy="15" r="4.15"/><circle cx="45" cy="15" r="4.15"/><circle cx="55" cy="15" r="4.15"/><circle cx="65" cy="15" r="4.15"/><circle cx="75" cy="15" r="4.15"/><circle cx="85" cy="15" r="4.15"/><circle cx="95" cy="15" r="4.15"/><circle cx="5" cy="5" r="4.15"/><circle cx="15" cy="5" r="4.15"/><circle cx="25" cy="5" r="4.15"/><circle cx="35" cy="5" r="4.15"/><circle cx="45" cy="5" r="4.15"/><circle cx="55" cy="5" r="4.15"/><circle cx="65" cy="5" r="4.15"/><circle cx="75" cy="5" r="4.15"/><circle cx="85" cy="5" r="4.15"/><circle cx="95" cy="5" r="4.15"/></svg><div class="scores"><strong>24%</strong><span>за</span><small>76% против</small></div></figure></div>
+    </div>
+    <footer>
+      <p>Каждое название оценивается отдельно. Одна точка соответствует 1% условных ответов.</p>
+      <span class="number">1 / 4</span>
+    </footer>
+  </div>
+</section>
+<section class="alternatives" aria-labelledby="compare">
+  <div class="page">
+    <div class="heading">
+      <h2 id="compare">Почему пять вариантов уступают «Номерку»</h2>
+      <p>При выборе учитывали связь с отелями, уместность в деловой переписке и вероятность ошибки при записи на слух.</p>
+    </div>
+    <table class="risks">
+      <thead><tr><th>Название</th><th>Что передаёт</th><th>Риск для бренда</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">Всеброни.ру</th><td>Бронирования в одном месте</td><td>По адресу можно принять сервис для отелей за сайт, где гости бронируют жильё.</td></tr>
+        <tr><th scope="row">Сутоки</th><td>Посуточная аренда</td><td>На слух легко пропустить «о» после «т» и ввести в поиске привычное слово «сутки».</td></tr>
+        <tr><th scope="row">Румрум</th><td>Гостиничный номер (room)</td><td>Повтор слова придаёт названию слишком игровой тон для деловой переписки.</td></tr>
+        <tr><th scope="row">Хостлайн</th><td>Связь с владельцем жилья</td><td>Сочетание «хост» и «лайн» может напомнить службу поддержки хостинга.</td></tr>
+        <tr><th scope="row">РМК</th><td>Российский менеджер каналов</td><td>Без расшифровки РМК напоминает код старой учётной системы. Связь с отелями теряется.</td></tr>
+      </tbody>
+    </table>
+    <footer><p>РМК короче только на письме. В устной речи «эр-эм-ка» и «но-ме-ро́к» занимают по три слога.</p><span class="number">2 / 4</span></footer>
+  </div>
+</section>
+<section class="research" aria-labelledby="study">
+  <div class="page">
+    <div class="heading">
+      <h2 id="study">Запоминаемость названий и знаков</h2>
+      <p>Участникам эксперимента в Португалии на 15 секунд показали десять вымышленных брендов. В каждой группе меняли название и знак одного из них.</p>
+    </div>
+    <table class="evidence">
+      <thead><tr><th scope="col">Показатель</th><th scope="col">Слово с рисунком<small>90 участников</small></th><th scope="col">Слово без рисунка<small>90 участников</small></th><th scope="col">Набор букв<small>91 участник</small></th></tr></thead>
+      <tbody>
+        <tr class="recall"><th scope="row">Вспомнили <br>без подсказки</th><td><svg class="dots" aria-hidden="true" viewBox="0 0 200 50" xmlns="http://www.w3.org/2000/svg"><circle cx="5" cy="45" r="4.15" class="on"/><circle cx="5" cy="35" r="4.15" class="on"/><circle cx="5" cy="25" r="4.15" class="on"/><circle cx="5" cy="15" r="4.15" class="on"/><circle cx="5" cy="5" r="4.15" class="on"/><circle cx="15" cy="45" r="4.15" class="on"/><circle cx="15" cy="35" r="4.15" class="on"/><circle cx="15" cy="25" r="4.15" class="on"/><circle cx="15" cy="15" r="4.15" class="on"/><circle cx="15" cy="5" r="4.15" class="on"/><circle cx="25" cy="45" r="4.15" class="on"/><circle cx="25" cy="35" r="4.15" class="on"/><circle cx="25" cy="25" r="4.15" class="on"/><circle cx="25" cy="15" r="4.15" class="on"/><circle cx="25" cy="5" r="4.15" class="on"/><circle cx="35" cy="45" r="4.15" class="on"/><circle cx="35" cy="35" r="4.15" class="on"/><circle cx="35" cy="25" r="4.15" class="on"/><circle cx="35" cy="15" r="4.15" class="on"/><circle cx="35" cy="5" r="4.15" class="on"/><circle cx="45" cy="45" r="4.15" class="on"/><circle cx="45" cy="35" r="4.15" class="on"/><circle cx="45" cy="25" r="4.15" class="on"/><circle cx="45" cy="15" r="4.15" class="on"/><circle cx="45" cy="5" r="4.15" class="on"/><circle cx="55" cy="45" r="4.15" class="on"/><circle cx="55" cy="35" r="4.15" class="on"/><circle cx="55" cy="25" r="4.15" class="on"/><circle cx="55" cy="15" r="4.15" class="on"/><circle cx="55" cy="5" r="4.15" class="on"/><circle cx="65" cy="45" r="4.15" class="on"/><circle cx="65" cy="35" r="4.15" class="on"/><circle cx="65" cy="25" r="4.15" class="on"/><circle cx="65" cy="15" r="4.15" class="on"/><circle cx="65" cy="5" r="4.15" class="on"/><circle cx="75" cy="45" r="4.15" class="on"/><circle cx="75" cy="35" r="4.15" class="on"/><circle cx="75" cy="25" r="4.15" class="on"/><circle cx="75" cy="15" r="4.15" class="on"/><circle cx="75" cy="5" r="4.15" class="on"/><circle cx="85" cy="45" r="4.15"/><circle cx="85" cy="35" r="4.15"/><circle cx="85" cy="25" r="4.15"/><circle cx="85" cy="15" r="4.15"/><circle cx="85" cy="5" r="4.15"/><circle cx="95" cy="45" r="4.15"/><circle cx="95" cy="35" r="4.15"/><circle cx="95" cy="25" r="4.15"/><circle cx="95" cy="15" r="4.15"/><circle cx="95" cy="5" r="4.15"/><circle cx="105" cy="45" r="4.15"/><circle cx="105" cy="35" r="4.15"/><circle cx="105" cy="25" r="4.15"/><circle cx="105" cy="15" r="4.15"/><circle cx="105" cy="5" r="4.15"/><circle cx="115" cy="45" r="4.15"/><circle cx="115" cy="35" r="4.15"/><circle cx="115" cy="25" r="4.15"/><circle cx="115" cy="15" r="4.15"/><circle cx="115" cy="5" r="4.15"/><circle cx="125" cy="45" r="4.15"/><circle cx="125" cy="35" r="4.15"/><circle cx="125" cy="25" r="4.15"/><circle cx="125" cy="15" r="4.15"/><circle cx="125" cy="5" r="4.15"/><circle cx="135" cy="45" r="4.15"/><circle cx="135" cy="35" r="4.15"/><circle cx="135" cy="25" r="4.15"/><circle cx="135" cy="15" r="4.15"/><circle cx="135" cy="5" r="4.15"/><circle cx="145" cy="45" r="4.15"/><circle cx="145" cy="35" r="4.15"/><circle cx="145" cy="25" r="4.15"/><circle cx="145" cy="15" r="4.15"/><circle cx="145" cy="5" r="4.15"/><circle cx="155" cy="45" r="4.15"/><circle cx="155" cy="35" r="4.15"/><circle cx="155" cy="25" r="4.15"/><circle cx="155" cy="15" r="4.15"/><circle cx="155" cy="5" r="4.15"/><circle cx="165" cy="45" r="4.15"/><circle cx="165" cy="35" r="4.15"/><circle cx="165" cy="25" r="4.15"/><circle cx="165" cy="15" r="4.15"/><circle cx="165" cy="5" r="4.15"/><circle cx="175" cy="45" r="4.15"/><circle cx="175" cy="35" r="4.15"/><circle cx="175" cy="25" r="4.15"/><circle cx="175" cy="15" r="4.15"/><circle cx="175" cy="5" r="4.15"/><circle cx="185" cy="45" r="4.15"/><circle cx="185" cy="35" r="4.15"/><circle cx="185" cy="25" r="4.15"/><circle cx="185" cy="15" r="4.15"/><circle cx="185" cy="5" r="4.15"/><circle cx="195" cy="45" r="4.15"/><circle cx="195" cy="35" r="4.15"/><circle cx="195" cy="25" r="4.15"/><circle cx="195" cy="15" r="4.15"/><circle cx="195" cy="5" r="4.15"/></svg><strong>40%</strong></td><td><svg class="dots" aria-hidden="true" viewBox="0 0 200 50" xmlns="http://www.w3.org/2000/svg"><circle cx="5" cy="45" r="4.15" class="on"/><circle cx="5" cy="35" r="4.15" class="on"/><circle cx="5" cy="25" r="4.15" class="on"/><circle cx="5" cy="15" r="4.15" class="on"/><circle cx="5" cy="5" r="4.15" class="on"/><circle cx="15" cy="45" r="4.15" class="on"/><circle cx="15" cy="35" r="4.15" class="on"/><circle cx="15" cy="25" r="4.15" class="on"/><circle cx="15" cy="15" r="4.15" class="on"/><circle cx="15" cy="5" r="4.15" class="on"/><circle cx="25" cy="45" r="4.15" class="on"/><circle cx="25" cy="35" r="4.15" class="on"/><circle cx="25" cy="25" r="4.15" class="on"/><circle cx="25" cy="15" r="4.15" class="on"/><circle cx="25" cy="5" r="4.15" class="on"/><circle cx="35" cy="45" r="4.15" class="on"/><circle cx="35" cy="35" r="4.15" class="on"/><circle cx="35" cy="25" r="4.15" class="on"/><circle cx="35" cy="15" r="4.15" class="on"/><circle cx="35" cy="5" r="4.15" class="on"/><circle cx="45" cy="45" r="4.15" class="on"/><circle cx="45" cy="35" r="4.15" class="on"/><circle cx="45" cy="25" r="4.15" class="on"/><circle cx="45" cy="15" r="4.15" class="on"/><circle cx="45" cy="5" r="4.15" class="on"/><circle cx="55" cy="45" r="4.15" class="on"/><circle cx="55" cy="35" r="4.15" class="on"/><circle cx="55" cy="25" r="4.15" class="on"/><circle cx="55" cy="15" r="4.15" class="on"/><circle cx="55" cy="5" r="4.15" class="on"/><circle cx="65" cy="45" r="4.15" class="on"/><circle cx="65" cy="35" r="4.15" class="on"/><circle cx="65" cy="25" r="4.15"/><circle cx="65" cy="15" r="4.15"/><circle cx="65" cy="5" r="4.15"/><circle cx="75" cy="45" r="4.15"/><circle cx="75" cy="35" r="4.15"/><circle cx="75" cy="25" r="4.15"/><circle cx="75" cy="15" r="4.15"/><circle cx="75" cy="5" r="4.15"/><circle cx="85" cy="45" r="4.15"/><circle cx="85" cy="35" r="4.15"/><circle cx="85" cy="25" r="4.15"/><circle cx="85" cy="15" r="4.15"/><circle cx="85" cy="5" r="4.15"/><circle cx="95" cy="45" r="4.15"/><circle cx="95" cy="35" r="4.15"/><circle cx="95" cy="25" r="4.15"/><circle cx="95" cy="15" r="4.15"/><circle cx="95" cy="5" r="4.15"/><circle cx="105" cy="45" r="4.15"/><circle cx="105" cy="35" r="4.15"/><circle cx="105" cy="25" r="4.15"/><circle cx="105" cy="15" r="4.15"/><circle cx="105" cy="5" r="4.15"/><circle cx="115" cy="45" r="4.15"/><circle cx="115" cy="35" r="4.15"/><circle cx="115" cy="25" r="4.15"/><circle cx="115" cy="15" r="4.15"/><circle cx="115" cy="5" r="4.15"/><circle cx="125" cy="45" r="4.15"/><circle cx="125" cy="35" r="4.15"/><circle cx="125" cy="25" r="4.15"/><circle cx="125" cy="15" r="4.15"/><circle cx="125" cy="5" r="4.15"/><circle cx="135" cy="45" r="4.15"/><circle cx="135" cy="35" r="4.15"/><circle cx="135" cy="25" r="4.15"/><circle cx="135" cy="15" r="4.15"/><circle cx="135" cy="5" r="4.15"/><circle cx="145" cy="45" r="4.15"/><circle cx="145" cy="35" r="4.15"/><circle cx="145" cy="25" r="4.15"/><circle cx="145" cy="15" r="4.15"/><circle cx="145" cy="5" r="4.15"/><circle cx="155" cy="45" r="4.15"/><circle cx="155" cy="35" r="4.15"/><circle cx="155" cy="25" r="4.15"/><circle cx="155" cy="15" r="4.15"/><circle cx="155" cy="5" r="4.15"/><circle cx="165" cy="45" r="4.15"/><circle cx="165" cy="35" r="4.15"/><circle cx="165" cy="25" r="4.15"/><circle cx="165" cy="15" r="4.15"/><circle cx="165" cy="5" r="4.15"/><circle cx="175" cy="45" r="4.15"/><circle cx="175" cy="35" r="4.15"/><circle cx="175" cy="25" r="4.15"/><circle cx="175" cy="15" r="4.15"/><circle cx="175" cy="5" r="4.15"/><circle cx="185" cy="45" r="4.15"/><circle cx="185" cy="35" r="4.15"/><circle cx="185" cy="25" r="4.15"/><circle cx="185" cy="15" r="4.15"/><circle cx="185" cy="5" r="4.15"/><circle cx="195" cy="45" r="4.15"/><circle cx="195" cy="35" r="4.15"/><circle cx="195" cy="25" r="4.15"/><circle cx="195" cy="15" r="4.15"/><circle cx="195" cy="5" r="4.15"/></svg><strong>32%</strong></td><td><svg class="dots" aria-hidden="true" viewBox="0 0 200 50" xmlns="http://www.w3.org/2000/svg"><circle cx="5" cy="45" r="4.15" class="on"/><circle cx="5" cy="35" r="4.15" class="on"/><circle cx="5" cy="25" r="4.15" class="on"/><circle cx="5" cy="15" r="4.15"/><circle cx="5" cy="5" r="4.15"/><circle cx="15" cy="45" r="4.15"/><circle cx="15" cy="35" r="4.15"/><circle cx="15" cy="25" r="4.15"/><circle cx="15" cy="15" r="4.15"/><circle cx="15" cy="5" r="4.15"/><circle cx="25" cy="45" r="4.15"/><circle cx="25" cy="35" r="4.15"/><circle cx="25" cy="25" r="4.15"/><circle cx="25" cy="15" r="4.15"/><circle cx="25" cy="5" r="4.15"/><circle cx="35" cy="45" r="4.15"/><circle cx="35" cy="35" r="4.15"/><circle cx="35" cy="25" r="4.15"/><circle cx="35" cy="15" r="4.15"/><circle cx="35" cy="5" r="4.15"/><circle cx="45" cy="45" r="4.15"/><circle cx="45" cy="35" r="4.15"/><circle cx="45" cy="25" r="4.15"/><circle cx="45" cy="15" r="4.15"/><circle cx="45" cy="5" r="4.15"/><circle cx="55" cy="45" r="4.15"/><circle cx="55" cy="35" r="4.15"/><circle cx="55" cy="25" r="4.15"/><circle cx="55" cy="15" r="4.15"/><circle cx="55" cy="5" r="4.15"/><circle cx="65" cy="45" r="4.15"/><circle cx="65" cy="35" r="4.15"/><circle cx="65" cy="25" r="4.15"/><circle cx="65" cy="15" r="4.15"/><circle cx="65" cy="5" r="4.15"/><circle cx="75" cy="45" r="4.15"/><circle cx="75" cy="35" r="4.15"/><circle cx="75" cy="25" r="4.15"/><circle cx="75" cy="15" r="4.15"/><circle cx="75" cy="5" r="4.15"/><circle cx="85" cy="45" r="4.15"/><circle cx="85" cy="35" r="4.15"/><circle cx="85" cy="25" r="4.15"/><circle cx="85" cy="15" r="4.15"/><circle cx="85" cy="5" r="4.15"/><circle cx="95" cy="45" r="4.15"/><circle cx="95" cy="35" r="4.15"/><circle cx="95" cy="25" r="4.15"/><circle cx="95" cy="15" r="4.15"/><circle cx="95" cy="5" r="4.15"/><circle cx="105" cy="45" r="4.15"/><circle cx="105" cy="35" r="4.15"/><circle cx="105" cy="25" r="4.15"/><circle cx="105" cy="15" r="4.15"/><circle cx="105" cy="5" r="4.15"/><circle cx="115" cy="45" r="4.15"/><circle cx="115" cy="35" r="4.15"/><circle cx="115" cy="25" r="4.15"/><circle cx="115" cy="15" r="4.15"/><circle cx="115" cy="5" r="4.15"/><circle cx="125" cy="45" r="4.15"/><circle cx="125" cy="35" r="4.15"/><circle cx="125" cy="25" r="4.15"/><circle cx="125" cy="15" r="4.15"/><circle cx="125" cy="5" r="4.15"/><circle cx="135" cy="45" r="4.15"/><circle cx="135" cy="35" r="4.15"/><circle cx="135" cy="25" r="4.15"/><circle cx="135" cy="15" r="4.15"/><circle cx="135" cy="5" r="4.15"/><circle cx="145" cy="45" r="4.15"/><circle cx="145" cy="35" r="4.15"/><circle cx="145" cy="25" r="4.15"/><circle cx="145" cy="15" r="4.15"/><circle cx="145" cy="5" r="4.15"/><circle cx="155" cy="45" r="4.15"/><circle cx="155" cy="35" r="4.15"/><circle cx="155" cy="25" r="4.15"/><circle cx="155" cy="15" r="4.15"/><circle cx="155" cy="5" r="4.15"/><circle cx="165" cy="45" r="4.15"/><circle cx="165" cy="35" r="4.15"/><circle cx="165" cy="25" r="4.15"/><circle cx="165" cy="15" r="4.15"/><circle cx="165" cy="5" r="4.15"/><circle cx="175" cy="45" r="4.15"/><circle cx="175" cy="35" r="4.15"/><circle cx="175" cy="25" r="4.15"/><circle cx="175" cy="15" r="4.15"/><circle cx="175" cy="5" r="4.15"/><circle cx="185" cy="45" r="4.15"/><circle cx="185" cy="35" r="4.15"/><circle cx="185" cy="25" r="4.15"/><circle cx="185" cy="15" r="4.15"/><circle cx="185" cy="5" r="4.15"/><circle cx="195" cy="45" r="4.15"/><circle cx="195" cy="35" r="4.15"/><circle cx="195" cy="25" r="4.15"/><circle cx="195" cy="15" r="4.15"/><circle cx="195" cy="5" r="4.15"/></svg><strong>3%</strong></td></tr>
+        <tr><th scope="row">Узнали бренд</th><td>83%</td><td>66%</td><td>36%</td></tr>
+        <tr><th scope="row">Связали с категорией товара</th><td>55%</td><td>37%</td><td>7%</td></tr>
+      </tbody>
+    </table>
+    <div class="qualifier">Без подсказки слово с рисунком вспомнили 40% участников, набор букв — 3%. Разница составила 37 процентных пунктов. «Номерок» и РМК в эксперимент не входили.</div>
+    <footer><p><a href="https://www.sciencedirect.com/science/article/pii/S0148296323003028">de Lencastre, Machado и Costa, Journal of Business Research, 2023, таблица 2</a>. Группы 8, 3 и 1.</p><span class="number">3 / 4</span></footer>
+  </div>
+</section>
+<section class="identity" aria-labelledby="identity">
+  <div class="page">
+    <div class="heading">
+      <h2 id="identity">Название и логотип</h2>
+      <p>«Номерок» может напомнить о гардеробе. Поэтому при первом знакомстве с брендом стоит сразу указать, для кого работает сервис.</p>
+    </div>
+    <div class="specimen">
+      <div class="lockup">
+        <img src="assets/nomerok.svg" width="641" height="155" alt="Номерок">
         <p>Менеджер каналов для отелей<br>и управляющих компаний</p>
       </div>
-    </section>
-  </main>
-  <footer class="wrap" id="sources">
-    <div class="footer-head"><h2>Источники</h2><a href="#start">Наверх</a></div>
-    <div class="papers">
-      <article>
-        <h3><a href="https://www.sciencedirect.com/science/article/pii/S0148296323003028" target="_blank" rel="noopener noreferrer">Как запоминают слово и рисунок</a></h3>
-        <p>de Lencastre, Machado, Costa, 2023</p>
-        <p>Исследование, из которого взяты данные для графиков. В двух группах было по 90 человек. Буквенные сокращения увидел 91 участник.</p>
-      </article>
-      <article>
-        <h3><a href="https://journals.sagepub.com/doi/abs/10.1177/002224299806200202" target="_blank" rel="noopener noreferrer">Как узнают логотип</a></h3>
-        <p>Henderson, Cote, 1998</p>
-        <p>Авторы сравнили 195 знаков. Для нашей бирки важен их вопрос о сходстве ассоциаций. Что люди видят в ней без подписи?</p>
-      </article>
-      <article>
-        <h3><a href="https://journals.sagepub.com/doi/10.1177/002224299806200105" target="_blank" rel="noopener noreferrer">О чём говорит название</a></h3>
-        <p>Keller, Heckler, Houston, 1998</p>
-        <p>Люди лучше запоминали свойства товара, на которые намекало название. «Номерок» напоминает об отеле. Функцию сервиса поясняет подпись.</p>
-      </article>
+      <img class="tag" src="assets/construction.svg" width="256" height="256" alt="Бирка из 17 точек в сетке 7 на 7">
     </div>
-  </footer>
+    <dl class="facts">
+      <div><dt>7 букв, 3 слога</dt><dd>Ударение падает на последний слог. В речи название склоняется. «Проверьте бронь в „Номерке“».</dd></div>
+      <div><dt>17 точек в сетке 7 × 7</dt><dd>Точки образуют бирку от ключа. Просвет вверху обозначает отверстие для кольца.</dd></div>
+      <div><dt>Высота знака и надписи</dt><dd>В исходном макете высота знака составляет 120 пикселей, а надписи с учётом буквы «р» — 121 пиксель.</dd></div>
+    </dl>
+    <footer><p>Об узнаваемости знака <a href="https://journals.sagepub.com/doi/abs/10.1177/002224299806200202">Henderson и Cote, 1998</a>. О связи названия со свойствами продукта <a href="https://journals.sagepub.com/doi/10.1177/002224299806200105">Keller, Heckler и Houston, 1998</a>.</p><span class="number">4 / 4</span></footer>
+  </div>
+</section>
+</main>
 </body>
 </html>
