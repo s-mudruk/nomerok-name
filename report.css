@@ -22,7 +22,7 @@
   font-synthesis:none;
 }
 * {box-sizing:border-box}
-body,h1,h2,h3,p,figure {margin:0}
+body,h1,h2,p,figure {margin:0}
 a {color:inherit;text-underline-offset:.2em;text-decoration-thickness:1px}
 a:focus-visible {outline:2px solid currentColor;outline-offset:6px}
 img,svg {display:block;max-width:100%;height:auto}
@@ -38,21 +38,13 @@ img,svg {display:block;max-width:100%;height:auto}
 }
 .summary {background:#202720;color:#f6f7f3;--secondary:#c2cec5}
 .summary .page {padding-top:1.95em}
-h1,h2,h3,strong {font-weight:500;line-height:1.15;letter-spacing:-.032em}
-h1 {font-size:2.22em}
-h2 {font-size:1.89em}
-em {font-style:normal;color:var(--accent)}
-h3,.survey-head h2 {font-size:1.24em;letter-spacing:-.023em}
+h1,h2,strong {font-weight:500;line-height:1.2;letter-spacing:-.025em}
+h1,h2 {font-size:1.2em;text-wrap:balance}
 p,td {text-wrap:pretty}
-.heading p,.intro p,.recall p {margin-top:.7em}
-header,.byline,.survey-head,footer,.specimen {display:flex;align-items:center;justify-content:space-between}
-header,.byline {font-weight:500}
-.byline {gap:.72em}
-.byline img {width:1.75em;filter:brightness(0) invert(93%) sepia(10%) saturate(1155%) hue-rotate(86deg)}
-.print-only {display:none}
-.pdf {font-size:16px;min-height:44px;display:inline-flex;align-items:center}
-.intro {margin-top:2.15em}
-.survey {margin:2.7em 0 3em}
+header,.survey-head,footer,.specimen {display:flex;align-items:center;justify-content:space-between}
+.brand {width:1.65em;filter:brightness(0) invert(93%) sepia(10%) saturate(1155%) hue-rotate(86deg)}
+.pdf {font-size:15px;min-height:44px;display:inline-flex;align-items:center;color:var(--secondary)}
+.survey {margin:1.7em 0 2.4em}
 .survey-head {gap:1em;align-items:baseline}
 .survey-head p {color:var(--secondary);font-size:max(14px,.89em)}
 .candidates {display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:2.2em;margin-top:1.85em}
@@ -78,18 +70,18 @@ footer {color:var(--secondary);align-items:end;gap:1.4em;font-size:max(14px,.805
 .risks th:not(:last-child),.risks td:not(:last-child) {padding-right:1.35em}
 .risks thead th {font-size:.92em;color:var(--secondary);padding-bottom:1.3em}
 .risks tbody th {font-size:1.06em;letter-spacing:-.02em}
-.risks tbody tr + tr > * {padding-top:1.15em}
+.risks tbody tr:not(:last-child) {height:3.85em}
+.risks tbody tr:not(:last-child) > * {padding-bottom:.9em}
 .risks tbody tr:first-child {color:var(--green)}
 .risks tbody tr:first-child td:nth-child(-n+3) {font-weight:500}
 .identity {background:#e8f5ed}
-.specimen {margin:1.8em 0 2.2em;padding-right:10%}
+.specimen {margin:0 0 2.7em;padding-right:10%}
 .lockup {width:47%}
 .lockup img {width:100%;margin-left:-1.25%}
 .lockup p {font-size:1.12em;letter-spacing:-.021em;line-height:1.2;margin-top:.85em}
 .tag img {width:9.2em;margin:0 auto}
 .tag figcaption {font-size:.9em;margin-top:.5em;color:var(--secondary);text-align:center}
 .recall {margin-bottom:2.5em}
-.recall p {margin-top:.5em}
 .comparisons {display:grid;grid-template-columns:repeat(3,1fr);margin-top:1.45em;gap:2em}
 .comparisons figure {display:flex;align-items:center;gap:1.1em}
 .comparisons .dots {width:46%;fill:#c5dace;flex:none}
@@ -107,7 +99,9 @@ footer {color:var(--secondary);align-items:end;gap:1.4em;font-size:max(14px,.805
 @media screen and (max-width:920px) {
   .risks {font-size:15px}
   .risks tbody th {font-size:1em}
-  .survey-head h2 {font-size:18px}
+  h1,h2 {font-size:18px}
+  .survey-head {display:block}
+  .survey-head p {margin-top:7px}
   .candidates figcaption {font-size:1.85vw}
   .scores strong {font-size:2.8vw}
   .scores small {font-size:14px}
@@ -118,18 +112,9 @@ footer {color:var(--secondary);align-items:end;gap:1.4em;font-size:max(14px,.805
 @media screen and (max-width:740px) {
   .page {padding:34px max(16px,5%) 30px}
   .summary .page {padding-top:12px}
-  .byline {font-size:15px;gap:8px}
-  .byline img {width:24px}
+  .brand {width:24px}
   .pdf {font-size:14px}
-  h1 {font-size:clamp(22px,6.35vw,30px)}
-  h2 {font-size:clamp(24px,6.4vw,28px)}
-  h3,.survey-head h2 {font-size:18px}
-  .intro {margin-top:18px}
-  .intro p,.heading p {margin-top:10px}
-  .survey {margin:25px 0}
-  .survey-head {display:block}
-  .survey-head h2 {text-wrap:balance}
-  .survey-head p {margin-top:6px}
+  .survey {margin:18px 0 22px}
   .candidates {grid-template-columns:repeat(3,minmax(0,1fr));gap:22px 3vw;margin-top:20px}
   .candidates figcaption {font-size:clamp(13px,3.8vw,17px)}
   .scores strong {font-size:clamp(18px,4.8vw,22px);margin-top:4px}
@@ -141,6 +126,7 @@ footer {color:var(--secondary);align-items:end;gap:1.4em;font-size:max(14px,.805
   .risks thead {position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
   .risks thead th:nth-child(n) {display:block;width:1px;height:1px;padding:0;overflow:hidden}
   .risks tbody {display:block}
+  .risks tbody tr:not(:last-child) {height:auto}
   .risks tbody tr {display:grid;grid-template-columns:1fr auto auto;gap:5px 12px;align-items:baseline}
   .risks tbody tr+tr {margin-top:22px}
   .risks tbody tr > * {width:auto;padding:0!important}
@@ -150,7 +136,7 @@ footer {color:var(--secondary);align-items:end;gap:1.4em;font-size:max(14px,.805
   .risks tbody tr td:nth-child(n+4) {grid-column:1/-1}
   .risks tbody tr td:nth-child(4) {font-size:14px;color:var(--secondary)}
   .risks tbody tr td:last-child {font-size:16px;color:var(--ink)}
-  .specimen {margin:28px 0 34px;padding:0;gap:4%}
+  .specimen {margin:0 0 34px;padding:0;gap:4%}
   .lockup {width:65%}
   .lockup p {font-size:clamp(13px,3.7vw,17px);margin-top:12px}
   .tag {width:31%}
@@ -164,14 +150,13 @@ footer {color:var(--secondary);align-items:end;gap:1.4em;font-size:max(14px,.805
 }
 @media screen and (max-width:365px) {
   .page {font-size:15px}
-  .byline,.pdf {font-size:13px}
-  .byline img {width:20px}
+  .pdf {font-size:13px}
+  .brand {width:20px}
   .risks tbody tr {column-gap:7px}
   .risks tbody tr td {font-size:12px}
-  .survey-head h2 {font-size:16px}
+  h1,h2 {font-size:16px}
   .survey-head p {font-size:13px}
   .scores small,.comparisons figcaption {font-size:13px}
-  .intro {margin-top:9px}
   .candidates {gap:15px 7px;margin-top:14px}
   .candidates .dots {width:77%;margin-bottom:6px}
   .survey {margin:18px 0}
@@ -181,15 +166,23 @@ footer {color:var(--secondary);align-items:end;gap:1.4em;font-size:max(14px,.805
 @media print {
   :root {-webkit-print-color-adjust:exact;print-color-adjust:exact}
   .pdf {display:none}
-  .print-only {display:block;font-size:.95em;font-weight:400;color:var(--secondary)}
   section {break-after:page;break-inside:avoid}
   section:last-child {break-after:auto}
   .page {width:1280px;height:720px;padding:52px 68px 40px;font-size:18px}
-  .intro {margin-top:2.7em}
-  .survey {margin-top:3.2em}
-  .candidates {margin-top:2.15em}
-  .risks tbody tr + tr > * {padding-top:22px}
+  .survey {margin:auto 0}
+  .summary footer {margin-top:0}
+  .survey-head h1 {font-size:1.4em}
+  .candidates {margin-top:3em}
+  .candidates .dots {width:100%;margin-bottom:1.45em}
+  .candidates figcaption {font-size:1.15em}
+  .scores strong {margin-top:.6em}
+  .scores small {margin-top:.5em}
+  h2 {font-size:1.4em}
+  .risks tbody tr:not(:last-child) {height:4.15em}
   .risks {margin-bottom:26px}
-  .specimen {margin-top:2.55em;margin-bottom:3.5em}
-  .recall {margin-bottom:24px}
+  .specimen {margin:1.3em 0 4.5em}
+  .tag img {width:11em}
+  .lockup {width:53%}
+  .recall {margin-bottom:30px}
+  .comparisons {margin-top:2.4em}
 }
